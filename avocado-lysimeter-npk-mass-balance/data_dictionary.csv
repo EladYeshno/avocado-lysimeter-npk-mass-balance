@@ -1,0 +1,377 @@
+file,column,description
+data/trees.csv,tree,"Tree (lysimeter) number, 1–50"
+data/trees.csv,block,"Block, 1–5"
+data/trees.csv,treatment,Fertigation treatment (see README); elevated-micronutrient trees pooled into N40P5K50
+data/trees.csv,treatment_original,Treatment as applied (Micro++ = reference N-P-K plus elevated micronutrients)
+data/water_daily.csv,date,Date (YYYY-MM-DD)
+data/water_daily.csv,tree,"Tree (lysimeter) number, 1–50"
+data/water_daily.csv,block,"Block, 1–5"
+data/water_daily.csv,treatment,Fertigation treatment (see README); elevated-micronutrient trees pooled into N40P5K50
+data/water_daily.csv,treatment_original,Treatment as applied (Micro++ = reference N-P-K plus elevated micronutrients)
+data/water_daily.csv,age,Tree age in growing years (March–February); age 1 = Mar 2019–Feb 2020
+data/water_daily.csv,season,"winter Dec–Feb, spring Mar–May, summer Jun–Aug, autumn Sep–Nov"
+data/water_daily.csv,I_L,Irrigation (L per tree)
+data/water_daily.csv,D_L,Drainage (L per tree)
+data/water_daily.csv,ET_L,Transpiration ET = I − D (L per tree)
+data/water_daily.csv,I_source,"Source of the irrigation value: logger_daily, controller_setting (treatment setting ÷ 5 trees), tank_weighing (mean daily irrigation between weighings), sampling_day, interpolated"
+data/water_daily.csv,D_source,"Source of the drainage value: logger_daily, sampling_day (24-h collection), interpolated_LF (D = I × interpolated leaching fraction), model_Kc (D = I − Kc × ET0 × 22 m²)"
+data/water_daily.csv,D_measured,TRUE = drainage measured on that day
+data/water_daily.csv,LF_interp,Leaching fraction D/I interpolated between measured days
+data/water_daily.csv,Kc,Crop coefficient used on modelled days (ET / (ET0 × 22 m²))
+data/water_monthly_tree.csv,tree,"Tree (lysimeter) number, 1–50"
+data/water_monthly_tree.csv,block,"Block, 1–5"
+data/water_monthly_tree.csv,treatment,Fertigation treatment (see README); elevated-micronutrient trees pooled into N40P5K50
+data/water_monthly_tree.csv,treatment_original,Treatment as applied (Micro++ = reference N-P-K plus elevated micronutrients)
+data/water_monthly_tree.csv,month,Month (YYYY-MM)
+data/water_monthly_tree.csv,age,Tree age in growing years (March–February); age 1 = Mar 2019–Feb 2020
+data/water_monthly_tree.csv,I_L,Irrigation (L per tree)
+data/water_monthly_tree.csv,D_L,Drainage (L per tree)
+data/water_monthly_tree.csv,ET_L,Transpiration ET = I − D (L per tree)
+data/water_monthly_tree.csv,n_days,Days with water data in the month
+data/water_monthly_tree.csv,n_measured_D_days,Days with measured drainage in the month
+data/water_monthly_tree.csv,n_modelled_days,Days with modelled drainage (model_Kc) in the month
+data/water_monthly_tree.csv,D_mode,"How the month's drainage was obtained: measured (≥ 80% of days), interpolated_LF or model_Kc"
+data/water_monthly_tree.csv,days_in_month,Calendar days in the month
+data/water_monthly_tree.csv,ET_Lday,Mean daily transpiration (L per tree per day)
+data/water_monthly_tree.csv,LF,Leaching fraction D/I
+data/et0_daily.csv,date,Date (YYYY-MM-DD)
+data/et0_daily.csv,ET0_mm,"FAO-56 reference evapotranspiration (mm per day), Open-Meteo"
+data/et0_daily.csv,ET0_L_per_tree,ET0 × 22 m² ground area per tree (L per tree per day)
+data/chemistry_irrigation.csv,date,Date (YYYY-MM-DD)
+data/chemistry_irrigation.csv,treatment,Fertigation treatment (see README); elevated-micronutrient trees pooled into N40P5K50
+data/chemistry_irrigation.csv,Ca,Ca (mg/L)
+data/chemistry_irrigation.csv,Fe,Fe (mg/L)
+data/chemistry_irrigation.csv,K,K (mg/L)
+data/chemistry_irrigation.csv,Mg,Mg (mg/L)
+data/chemistry_irrigation.csv,N,"N (mg/L): mineral N (NO3-N + NH4-N) for lab_A, N as reported for lab_B"
+data/chemistry_irrigation.csv,NH4,NH4-N (mg/L)
+data/chemistry_irrigation.csv,NO3,NO3-N (mg/L)
+data/chemistry_irrigation.csv,P,P (mg/L)
+data/chemistry_irrigation.csv,lab,"Laboratory: lab_A = 2019–July 2023 (photometric N and P, AAS K); lab_B = December 2023 onwards (ICP-OES P and K, combustion N)"
+data/chemistry_irrigation.csv,age,Tree age in growing years (March–February); age 1 = Mar 2019–Feb 2020
+data/chemistry_irrigation.csv,month,Month (YYYY-MM)
+data/chemistry_drainage.csv,date,Date (YYYY-MM-DD)
+data/chemistry_drainage.csv,treatment,Fertigation treatment (see README); elevated-micronutrient trees pooled into N40P5K50
+data/chemistry_drainage.csv,tree,"Tree (lysimeter) number, 1–50"
+data/chemistry_drainage.csv,Ca,Ca (mg/L)
+data/chemistry_drainage.csv,EC,Electrical conductivity (dS/m)
+data/chemistry_drainage.csv,Fe,Fe (mg/L)
+data/chemistry_drainage.csv,K,K (mg/L)
+data/chemistry_drainage.csv,Mg,Mg (mg/L)
+data/chemistry_drainage.csv,N,"N (mg/L): mineral N (NO3-N + NH4-N) for lab_A, N as reported for lab_B"
+data/chemistry_drainage.csv,NH4,NH4-N (mg/L)
+data/chemistry_drainage.csv,NO3,NO3-N (mg/L)
+data/chemistry_drainage.csv,P,P (mg/L)
+data/chemistry_drainage.csv,pH,pH
+data/chemistry_drainage.csv,lab,"Laboratory: lab_A = 2019–July 2023 (photometric N and P, AAS K); lab_B = December 2023 onwards (ICP-OES P and K, combustion N)"
+data/chemistry_drainage.csv,age,Tree age in growing years (March–February); age 1 = Mar 2019–Feb 2020
+data/chemistry_drainage.csv,month,Month (YYYY-MM)
+data/chemistry_drainage.csv,excluded,"TRUE = drainage sample of 25 June–24 August 2025, excluded from all calculations (see README)"
+data/mass_balance_monthly_tree.csv,tree,"Tree (lysimeter) number, 1–50"
+data/mass_balance_monthly_tree.csv,block,"Block, 1–5"
+data/mass_balance_monthly_tree.csv,treatment,Fertigation treatment (see README); elevated-micronutrient trees pooled into N40P5K50
+data/mass_balance_monthly_tree.csv,treatment_original,Treatment as applied (Micro++ = reference N-P-K plus elevated micronutrients)
+data/mass_balance_monthly_tree.csv,month,Month (YYYY-MM)
+data/mass_balance_monthly_tree.csv,age,Tree age in growing years (March–February); age 1 = Mar 2019–Feb 2020
+data/mass_balance_monthly_tree.csv,I_L,Irrigation (L per tree)
+data/mass_balance_monthly_tree.csv,D_L,Drainage (L per tree)
+data/mass_balance_monthly_tree.csv,ET_L,Transpiration ET = I − D (L per tree)
+data/mass_balance_monthly_tree.csv,n_days,Days with water data in the month
+data/mass_balance_monthly_tree.csv,n_measured_D_days,Days with measured drainage in the month
+data/mass_balance_monthly_tree.csv,n_modelled_days,Days with modelled drainage (model_Kc) in the month
+data/mass_balance_monthly_tree.csv,D_mode,"How the month's drainage was obtained: measured (≥ 80% of days), interpolated_LF or model_Kc"
+data/mass_balance_monthly_tree.csv,days_in_month,Calendar days in the month
+data/mass_balance_monthly_tree.csv,ET_Lday,Mean daily transpiration (L per tree per day)
+data/mass_balance_monthly_tree.csv,LF,Leaching fraction D/I
+data/mass_balance_monthly_tree.csv,Ci_N,Irrigation N concentration (mg/L)
+data/mass_balance_monthly_tree.csv,Ci_P,Irrigation P concentration (mg/L)
+data/mass_balance_monthly_tree.csv,Ci_K,Irrigation K concentration (mg/L)
+data/mass_balance_monthly_tree.csv,Ci_source,"Monthly irrigation concentration: measured, interpolated (gap of ≤ 2 months) or none"
+data/mass_balance_monthly_tree.csv,Cd_N,Drainage N concentration (mg/L)
+data/mass_balance_monthly_tree.csv,Cd_P,Drainage P concentration (mg/L)
+data/mass_balance_monthly_tree.csv,Cd_K,Drainage K concentration (mg/L)
+data/mass_balance_monthly_tree.csv,Cd_source,"Monthly drainage concentration: tree_measured, tree_interpolated, treatment_mean, treatment_mean_interpolated or none (several values joined by commas in the treatment file)"
+data/mass_balance_monthly_tree.csv,S_N,"N supplied, S = I × Ci (g per tree)"
+data/mass_balance_monthly_tree.csv,L_N,"N leached, L = D × Cd (g per tree)"
+data/mass_balance_monthly_tree.csv,U_N,"N uptake, U = S − L (g per tree)"
+data/mass_balance_monthly_tree.csv,U_ET_N,N uptake to ET ratio U/ET (mg/L)
+data/mass_balance_monthly_tree.csv,U_S_N,N uptake efficiency U/S (fraction)
+data/mass_balance_monthly_tree.csv,R_N,N drainage-to-irrigation concentration ratio Cd/Ci
+data/mass_balance_monthly_tree.csv,S_P,"P supplied, S = I × Ci (g per tree)"
+data/mass_balance_monthly_tree.csv,L_P,"P leached, L = D × Cd (g per tree)"
+data/mass_balance_monthly_tree.csv,U_P,"P uptake, U = S − L (g per tree)"
+data/mass_balance_monthly_tree.csv,U_ET_P,P uptake to ET ratio U/ET (mg/L)
+data/mass_balance_monthly_tree.csv,U_S_P,P uptake efficiency U/S (fraction)
+data/mass_balance_monthly_tree.csv,R_P,P drainage-to-irrigation concentration ratio Cd/Ci
+data/mass_balance_monthly_tree.csv,S_K,"K supplied, S = I × Ci (g per tree)"
+data/mass_balance_monthly_tree.csv,L_K,"K leached, L = D × Cd (g per tree)"
+data/mass_balance_monthly_tree.csv,U_K,"K uptake, U = S − L (g per tree)"
+data/mass_balance_monthly_tree.csv,U_ET_K,K uptake to ET ratio U/ET (mg/L)
+data/mass_balance_monthly_tree.csv,U_S_K,K uptake efficiency U/S (fraction)
+data/mass_balance_monthly_tree.csv,R_K,K drainage-to-irrigation concentration ratio Cd/Ci
+data/mass_balance_monthly_tree.csv,water_modelled,TRUE = month (or year) includes drainage modelled from ET0; such months count for N and P budgets but not for K
+data/mass_balance_monthly_tree.csv,valid,TRUE = month has a complete budget (N and P; K also unless water_modelled)
+data/mass_balance_monthly_tree.csv,gap,TRUE = month within the August 2023–July 2024 laboratory interruption
+data/mass_balance_monthly_tree.csv,season,"winter Dec–Feb, spring Mar–May, summer Jun–Aug, autumn Sep–Nov"
+data/mass_balance_monthly_tree.csv,stage,"non-bearing (ages 1–3), transition (age 4), bearing (ages 5–7)"
+data/mass_balance_monthly_treatment.csv,treatment,Fertigation treatment (see README); elevated-micronutrient trees pooled into N40P5K50
+data/mass_balance_monthly_treatment.csv,month,Month (YYYY-MM)
+data/mass_balance_monthly_treatment.csv,age,Tree age in growing years (March–February); age 1 = Mar 2019–Feb 2020
+data/mass_balance_monthly_treatment.csv,season,"winter Dec–Feb, spring Mar–May, summer Jun–Aug, autumn Sep–Nov"
+data/mass_balance_monthly_treatment.csv,stage,"non-bearing (ages 1–3), transition (age 4), bearing (ages 5–7)"
+data/mass_balance_monthly_treatment.csv,I_L,Irrigation (L per tree)
+data/mass_balance_monthly_treatment.csv,D_L,Drainage (L per tree)
+data/mass_balance_monthly_treatment.csv,ET_L,Transpiration ET = I − D (L per tree)
+data/mass_balance_monthly_treatment.csv,ET_Lday,Mean daily transpiration (L per tree per day)
+data/mass_balance_monthly_treatment.csv,LF,Leaching fraction D/I
+data/mass_balance_monthly_treatment.csv,Ci_N,Irrigation N concentration (mg/L)
+data/mass_balance_monthly_treatment.csv,Ci_P,Irrigation P concentration (mg/L)
+data/mass_balance_monthly_treatment.csv,Ci_K,Irrigation K concentration (mg/L)
+data/mass_balance_monthly_treatment.csv,Cd_N,Drainage N concentration (mg/L)
+data/mass_balance_monthly_treatment.csv,Cd_P,Drainage P concentration (mg/L)
+data/mass_balance_monthly_treatment.csv,Cd_K,Drainage K concentration (mg/L)
+data/mass_balance_monthly_treatment.csv,S_N,"N supplied, S = I × Ci (g per tree)"
+data/mass_balance_monthly_treatment.csv,L_N,"N leached, L = D × Cd (g per tree)"
+data/mass_balance_monthly_treatment.csv,U_N,"N uptake, U = S − L (g per tree)"
+data/mass_balance_monthly_treatment.csv,U_ET_N,N uptake to ET ratio U/ET (mg/L)
+data/mass_balance_monthly_treatment.csv,U_S_N,N uptake efficiency U/S (fraction)
+data/mass_balance_monthly_treatment.csv,R_N,N drainage-to-irrigation concentration ratio Cd/Ci
+data/mass_balance_monthly_treatment.csv,S_P,"P supplied, S = I × Ci (g per tree)"
+data/mass_balance_monthly_treatment.csv,L_P,"P leached, L = D × Cd (g per tree)"
+data/mass_balance_monthly_treatment.csv,U_P,"P uptake, U = S − L (g per tree)"
+data/mass_balance_monthly_treatment.csv,U_ET_P,P uptake to ET ratio U/ET (mg/L)
+data/mass_balance_monthly_treatment.csv,U_S_P,P uptake efficiency U/S (fraction)
+data/mass_balance_monthly_treatment.csv,R_P,P drainage-to-irrigation concentration ratio Cd/Ci
+data/mass_balance_monthly_treatment.csv,S_K,"K supplied, S = I × Ci (g per tree)"
+data/mass_balance_monthly_treatment.csv,L_K,"K leached, L = D × Cd (g per tree)"
+data/mass_balance_monthly_treatment.csv,U_K,"K uptake, U = S − L (g per tree)"
+data/mass_balance_monthly_treatment.csv,U_ET_K,K uptake to ET ratio U/ET (mg/L)
+data/mass_balance_monthly_treatment.csv,U_S_K,K uptake efficiency U/S (fraction)
+data/mass_balance_monthly_treatment.csv,R_K,K drainage-to-irrigation concentration ratio Cd/Ci
+data/mass_balance_monthly_treatment.csv,n_trees,Number of trees
+data/mass_balance_monthly_treatment.csv,Ci_source,"Monthly irrigation concentration: measured, interpolated (gap of ≤ 2 months) or none"
+data/mass_balance_monthly_treatment.csv,Cd_source,"Monthly drainage concentration: tree_measured, tree_interpolated, treatment_mean, treatment_mean_interpolated or none (several values joined by commas in the treatment file)"
+data/mass_balance_events.csv,date,Date (YYYY-MM-DD)
+data/mass_balance_events.csv,treatment,Fertigation treatment (see README); elevated-micronutrient trees pooled into N40P5K50
+data/mass_balance_events.csv,tree,"Tree (lysimeter) number, 1–50"
+data/mass_balance_events.csv,Ca,Ca (mg/L)
+data/mass_balance_events.csv,EC,Electrical conductivity (dS/m)
+data/mass_balance_events.csv,Fe,Fe (mg/L)
+data/mass_balance_events.csv,Cd_K,Drainage K concentration (mg/L)
+data/mass_balance_events.csv,Mg,Mg (mg/L)
+data/mass_balance_events.csv,Cd_N,Drainage N concentration (mg/L)
+data/mass_balance_events.csv,NH4,NH4-N (mg/L)
+data/mass_balance_events.csv,NO3,NO3-N (mg/L)
+data/mass_balance_events.csv,Cd_P,Drainage P concentration (mg/L)
+data/mass_balance_events.csv,pH,pH
+data/mass_balance_events.csv,lab,"Laboratory: lab_A = 2019–July 2023 (photometric N and P, AAS K); lab_B = December 2023 onwards (ICP-OES P and K, combustion N)"
+data/mass_balance_events.csv,age,Tree age in growing years (March–February); age 1 = Mar 2019–Feb 2020
+data/mass_balance_events.csv,month,Month (YYYY-MM)
+data/mass_balance_events.csv,Ci_N,Irrigation N concentration (mg/L)
+data/mass_balance_events.csv,Ci_P,Irrigation P concentration (mg/L)
+data/mass_balance_events.csv,Ci_K,Irrigation K concentration (mg/L)
+data/mass_balance_events.csv,I_L,Irrigation (L per tree)
+data/mass_balance_events.csv,D_use,Drainage volume measured on the event day (L per tree)
+data/mass_balance_events.csv,ET_use,I − D_use on the event day (L per tree)
+data/mass_balance_events.csv,U_N,"N uptake, U = S − L (g per tree)"
+data/mass_balance_events.csv,U_ET_N,N uptake to ET ratio U/ET (mg/L)
+data/mass_balance_events.csv,R_N,N drainage-to-irrigation concentration ratio Cd/Ci
+data/mass_balance_events.csv,U_P,"P uptake, U = S − L (g per tree)"
+data/mass_balance_events.csv,U_ET_P,P uptake to ET ratio U/ET (mg/L)
+data/mass_balance_events.csv,R_P,P drainage-to-irrigation concentration ratio Cd/Ci
+data/mass_balance_events.csv,U_K,"K uptake, U = S − L (g per tree)"
+data/mass_balance_events.csv,U_ET_K,K uptake to ET ratio U/ET (mg/L)
+data/mass_balance_events.csv,R_K,K drainage-to-irrigation concentration ratio Cd/Ci
+data/mass_balance_events.csv,season,"winter Dec–Feb, spring Mar–May, summer Jun–Aug, autumn Sep–Nov"
+data/mass_balance_events.csv,stage,"non-bearing (ages 1–3), transition (age 4), bearing (ages 5–7)"
+data/mass_balance_annual_tree.csv,tree,"Tree (lysimeter) number, 1–50"
+data/mass_balance_annual_tree.csv,treatment,Fertigation treatment (see README); elevated-micronutrient trees pooled into N40P5K50
+data/mass_balance_annual_tree.csv,age,Tree age in growing years (March–February); age 1 = Mar 2019–Feb 2020
+data/mass_balance_annual_tree.csv,n_months,Months with a valid budget
+data/mass_balance_annual_tree.csv,n_modelled,Months with modelled water in the year
+data/mass_balance_annual_tree.csv,ET_m3,Transpiration of the valid months (m³ per tree)
+data/mass_balance_annual_tree.csv,U_N,"N uptake, U = S − L (g per tree)"
+data/mass_balance_annual_tree.csv,U_P,"P uptake, U = S − L (g per tree)"
+data/mass_balance_annual_tree.csv,U_K,"K uptake, U = S − L (g per tree)"
+data/mass_balance_annual_tree.csv,S_N,"N supplied, S = I × Ci (g per tree)"
+data/mass_balance_annual_tree.csv,S_P,"P supplied, S = I × Ci (g per tree)"
+data/mass_balance_annual_tree.csv,S_K,"K supplied, S = I × Ci (g per tree)"
+data/mass_balance_annual_tree.csv,n_months_K,Months valid for the K budget (measured drainage only)
+data/mass_balance_annual_tree.csv,ET_m3_K,Transpiration of the K-valid months (m³ per tree)
+data/mass_balance_annual_tree.csv,ET_avail_m3,Transpiration of the months with water data (m³ per tree)
+data/mass_balance_annual_tree.csv,n_water_months,Months with water data
+data/mass_balance_annual_tree.csv,share_avail,Share of annual transpiration carried by those calendar months in complete years
+data/mass_balance_annual_tree.csv,ET_full_m3,Transpiration of the whole growing year (m³ per tree)
+data/mass_balance_annual_tree.csv,water_scaled,TRUE = annual transpiration scaled up for missing water months
+data/mass_balance_annual_tree.csv,U_N_scaled,N uptake scaled to whole-year transpiration (g per tree)
+data/mass_balance_annual_tree.csv,U_ET_N,N uptake to ET ratio U/ET (mg/L)
+data/mass_balance_annual_tree.csv,U_P_scaled,P uptake scaled to whole-year transpiration (g per tree)
+data/mass_balance_annual_tree.csv,U_ET_P,P uptake to ET ratio U/ET (mg/L)
+data/mass_balance_annual_tree.csv,U_K_scaled,K uptake scaled to whole-year transpiration (g per tree)
+data/mass_balance_annual_tree.csv,U_ET_K,K uptake to ET ratio U/ET (mg/L)
+data/lai.csv,tree,"Tree (lysimeter) number, 1–50"
+data/lai.csv,block,"Block, 1–5"
+data/lai.csv,treatment,Fertigation treatment (see README); elevated-micronutrient trees pooled into N40P5K50
+data/lai.csv,date,Date (YYYY-MM-DD)
+data/lai.csv,lai,Leaf area index (m²/m²) over 5.5 m² centred on the trunk
+data/lai.csv,age,Tree age in growing years (March–February); age 1 = Mar 2019–Feb 2020
+data/lai.csv,month,Month (YYYY-MM)
+data/stem.csv,tree,"Tree (lysimeter) number, 1–50"
+data/stem.csv,block,"Block, 1–5"
+data/stem.csv,treatment,Fertigation treatment (see README); elevated-micronutrient trees pooled into N40P5K50
+data/stem.csv,date,Date (YYYY-MM-DD)
+data/stem.csv,perimeter_cm,Stem perimeter (cm)
+data/stem.csv,age,Tree age in growing years (March–February); age 1 = Mar 2019–Feb 2020
+data/stem.csv,month,Month (YYYY-MM)
+data/stem.csv,area_cm2,Stem cross-sectional area = perimeter² / 4π (cm²)
+validation/water_interpolation_validation.csv,scenario,"Validation scenario (drainage kept every 14 days, or on the monthly sampling days only)"
+validation/water_interpolation_validation.csv,irrigation,Irrigation used in the test: measured daily or interpolated
+validation/water_interpolation_validation.csv,tree,"Tree (lysimeter) number, 1–50"
+validation/water_interpolation_validation.csv,treatment,Fertigation treatment (see README); elevated-micronutrient trees pooled into N40P5K50
+validation/water_interpolation_validation.csv,month_abs_err_pct,Median absolute error of monthly ET (%)
+validation/water_interpolation_validation.csv,annual_err_pct,Error of annual ET (%)
+validation/water_interpolation_validation.csv,n_months,Months with a valid budget
+validation/water_interpolation_validation_monthly.csv,scenario,"Validation scenario (drainage kept every 14 days, or on the monthly sampling days only)"
+validation/water_interpolation_validation_monthly.csv,tree,"Tree (lysimeter) number, 1–50"
+validation/water_interpolation_validation_monthly.csv,month,Month (YYYY-MM)
+validation/water_interpolation_validation_monthly.csv,ET_measured,Measured monthly ET (L per tree)
+validation/water_interpolation_validation_monthly.csv,ET_reconstructed,Reconstructed monthly ET (L per tree)
+validation/kc_model_validation.csv,tree,"Tree (lysimeter) number, 1–50"
+validation/kc_model_validation.csv,treatment,Fertigation treatment (see README); elevated-micronutrient trees pooled into N40P5K50
+validation/kc_model_validation.csv,age,Tree age in growing years (March–February); age 1 = Mar 2019–Feb 2020
+validation/kc_model_validation.csv,month,Month (YYYY-MM)
+validation/kc_model_validation.csv,I_L,Irrigation (L per tree)
+validation/kc_model_validation.csv,ET_L,Transpiration ET = I − D (L per tree)
+validation/kc_model_validation.csv,ET_pred,Predicted monthly ET (L per tree)
+validation/kc_model_validation.csv,D_L,Drainage (L per tree)
+validation/kc_model_validation.csv,D_pred,Predicted monthly drainage (L per tree)
+validation/kc_model_validation.csv,S_N,"N supplied, S = I × Ci (g per tree)"
+validation/kc_model_validation.csv,U_N,"N uptake, U = S − L (g per tree)"
+validation/kc_model_validation.csv,U_N_pred,Predicted monthly N uptake (g per tree)
+validation/kc_model_validation.csv,S_P,"P supplied, S = I × Ci (g per tree)"
+validation/kc_model_validation.csv,U_P,"P uptake, U = S − L (g per tree)"
+validation/kc_model_validation.csv,U_P_pred,Predicted monthly P uptake (g per tree)
+validation/kc_model_validation.csv,S_K,"K supplied, S = I × Ci (g per tree)"
+validation/kc_model_validation.csv,U_K,"K uptake, U = S − L (g per tree)"
+validation/kc_model_validation.csv,U_K_pred,Predicted monthly K uptake (g per tree)
+results/table1_reference_budgets.csv,age,Tree age in growing years (March–February); age 1 = Mar 2019–Feb 2020
+results/table1_reference_budgets.csv,n_months,Months with a valid budget
+results/table1_reference_budgets.csv,ET_valid,Transpiration of the valid months (m³ per tree)
+results/table1_reference_budgets.csv,ET_full,Transpiration of the whole growing year (m³ per tree)
+results/table1_reference_budgets.csv,S_N,"N supplied, S = I × Ci (g per tree)"
+results/table1_reference_budgets.csv,S_P,"P supplied, S = I × Ci (g per tree)"
+results/table1_reference_budgets.csv,S_K,"K supplied, S = I × Ci (g per tree)"
+results/table1_reference_budgets.csv,U_N,"N uptake, U = S − L (g per tree)"
+results/table1_reference_budgets.csv,U_P,"P uptake, U = S − L (g per tree)"
+results/table1_reference_budgets.csv,U_K,"K uptake, U = S − L (g per tree)"
+results/table1_reference_budgets.csv,U_ET_N,N uptake to ET ratio U/ET (mg/L)
+results/table1_reference_budgets.csv,U_ET_P,P uptake to ET ratio U/ET (mg/L)
+results/table1_reference_budgets.csv,U_ET_K,K uptake to ET ratio U/ET (mg/L)
+results/table1_reference_budgets.csv,U_S_N,N uptake efficiency U/S (fraction)
+results/table1_reference_budgets.csv,U_S_P,P uptake efficiency U/S (fraction)
+results/table1_reference_budgets.csv,U_S_K,K uptake efficiency U/S (fraction)
+results/table1_reference_budgets.csv,water_scaled,TRUE = annual transpiration scaled up for missing water months
+results/table1_reference_budgets.csv,n_months_K,Months valid for the K budget (measured drainage only)
+results/table1_reference_budgets.csv,water_modelled,TRUE = month (or year) includes drainage modelled from ET0; such months count for N and P budgets but not for K
+results/table1_reference_budgets.csv,LAI_AugOct,Mean August–October LAI
+results/table1_reference_budgets.csv,LAI_source,measured (empty = no August–October reading)
+results/table1_reference_budgets.csv,LF,Leaching fraction D/I
+results/table2_proportional_concentration.csv,nutrient,Nutrient
+results/table2_proportional_concentration.csv,season,"winter Dec–Feb, spring Mar–May, summer Jun–Aug, autumn Sep–Nov"
+results/table2_proportional_concentration.csv,stage,"non-bearing (ages 1–3), transition (age 4), bearing (ages 5–7)"
+results/table2_proportional_concentration.csv,n_events,Drainage-sampling events
+results/table2_proportional_concentration.csv,n_trees,Number of trees
+results/table2_proportional_concentration.csv,F_txt,F as printed in Table 2 (90% CI)
+results/table2_proportional_concentration.csv,U_ET_top,Median U/ET at the highest supply (mg/L)
+results/table2_proportional_concentration.csv,R_top,Median Cd/Ci at the highest supply
+results/table2_proportional_concentration.csv,slope_nonbearing,"Slope of U/ET against Ci, non-bearing stage"
+results/table2_proportional_concentration.csv,slope_bearing,"Slope of U/ET against Ci, bearing stage"
+results/table2_proportional_concentration.csv,p_interaction,P value of the Ci × stage interaction (Wald)
+results/uptake_curve_fits.csv,nutrient,Nutrient
+results/uptake_curve_fits.csv,season,"winter Dec–Feb, spring Mar–May, summer Jun–Aug, autumn Sep–Nov"
+results/uptake_curve_fits.csv,stage,"non-bearing (ages 1–3), transition (age 4), bearing (ages 5–7)"
+results/uptake_curve_fits.csv,n_events,Drainage-sampling events
+results/uptake_curve_fits.csv,n_trees,Number of trees
+results/uptake_curve_fits.csv,F,Proportional concentration (mg/L): supply at which drainage concentration equals irrigation concentration
+results/uptake_curve_fits.csv,F_lo,"F, 5th percentile of a tree-cluster bootstrap"
+results/uptake_curve_fits.csv,F_hi,"F, 95th percentile of the bootstrap"
+results/uptake_curve_fits.csv,F_found_share,Share of bootstrap replicates with a crossing in the tested range
+results/uptake_curve_fits.csv,Cmax,Saturating-curve Cmax (mg/L)
+results/uptake_curve_fits.csv,Cmax_lo,"Cmax, lower bound"
+results/uptake_curve_fits.csv,Cmax_hi,"Cmax, upper bound"
+results/uptake_curve_fits.csv,Km,Saturating-curve Km (mg/L)
+results/uptake_curve_fits.csv,Km_lo,"Km, lower bound"
+results/uptake_curve_fits.csv,Km_hi,"Km, upper bound"
+results/uptake_curve_fits.csv,U_ET_top_median,Median U/ET of the highest-supply events (mg/L)
+results/uptake_curve_fits.csv,R_top_median,Median Cd/Ci of the highest-supply events
+results/uptake_curve_fits.csv,Ci_max,Highest irrigation concentration tested (mg/L)
+results/mixed_model_interaction.csv,nutrient,Nutrient
+results/mixed_model_interaction.csv,season,"winter Dec–Feb, spring Mar–May, summer Jun–Aug, autumn Sep–Nov"
+results/mixed_model_interaction.csv,n,Number of events in the model
+results/mixed_model_interaction.csv,n_trees,Number of trees
+results/mixed_model_interaction.csv,slope_nonbearing,"Slope of U/ET against Ci, non-bearing stage"
+results/mixed_model_interaction.csv,slope_bearing,"Slope of U/ET against Ci, bearing stage"
+results/mixed_model_interaction.csv,p_interaction,P value of the Ci × stage interaction (Wald)
+results/mixed_model_interaction.csv,p_LR,P value of the likelihood-ratio test of the interaction
+results/mixed_model_interaction.csv,p_stage_main,P value of the stage main effect
+results/budgets_all_treatments.csv,treatment,Fertigation treatment (see README); elevated-micronutrient trees pooled into N40P5K50
+results/budgets_all_treatments.csv,age,Tree age in growing years (March–February); age 1 = Mar 2019–Feb 2020
+results/budgets_all_treatments.csv,n_months,Months with a valid budget
+results/budgets_all_treatments.csv,ET_full_m3,Transpiration of the whole growing year (m³ per tree)
+results/budgets_all_treatments.csv,U_N_scaled,N uptake scaled to whole-year transpiration (g per tree)
+results/budgets_all_treatments.csv,U_P_scaled,P uptake scaled to whole-year transpiration (g per tree)
+results/budgets_all_treatments.csv,U_K_scaled,K uptake scaled to whole-year transpiration (g per tree)
+results/budgets_all_treatments.csv,U_N,"N uptake, U = S − L (g per tree)"
+results/budgets_all_treatments.csv,U_P,"P uptake, U = S − L (g per tree)"
+results/budgets_all_treatments.csv,U_K,"K uptake, U = S − L (g per tree)"
+results/budgets_all_treatments.csv,S_N,"N supplied, S = I × Ci (g per tree)"
+results/budgets_all_treatments.csv,S_P,"P supplied, S = I × Ci (g per tree)"
+results/budgets_all_treatments.csv,S_K,"K supplied, S = I × Ci (g per tree)"
+results/budgets_all_treatments.csv,ET_m3,Transpiration of the valid months (m³ per tree)
+results/budgets_all_treatments.csv,n_trees,Number of trees
+results/budgets_all_treatments.csv,U_S_N_pct,N uptake efficiency U/S (%)
+results/budgets_all_treatments.csv,U_ET_N,N uptake to ET ratio U/ET (mg/L)
+results/budgets_all_treatments.csv,U_S_P_pct,P uptake efficiency U/S (%)
+results/budgets_all_treatments.csv,U_ET_P,P uptake to ET ratio U/ET (mg/L)
+results/budgets_all_treatments.csv,U_S_K_pct,K uptake efficiency U/S (%)
+results/budgets_all_treatments.csv,U_ET_K,K uptake to ET ratio U/ET (mg/L)
+results/fig2_et_points.csv,date,Date (YYYY-MM-DD)
+results/fig2_et_points.csv,tree,"Tree (lysimeter) number, 1–50"
+results/fig2_et_points.csv,ET_L,Transpiration ET = I − D (L per tree)
+results/fig2_et_points.csv,I_L,Irrigation (L per tree)
+results/fig2_et_points.csv,ET_source,logger_daily or sampling_day
+results/fig2_et_points.csv,block,"Block, 1–5"
+results/fig2_et_points.csv,treatment,Fertigation treatment (see README); elevated-micronutrient trees pooled into N40P5K50
+results/fig2_et_points.csv,panel,Figure panel (treatment; elevated-micronutrient trees pooled with the reference)
+results/fig5_stage_budgets.csv,nutrient,Nutrient
+results/fig5_stage_budgets.csv,stage,"non-bearing (ages 1–3), transition (age 4), bearing (ages 5–7)"
+results/fig5_stage_budgets.csv,ages,Ages included in the stage
+results/fig5_stage_budgets.csv,ET_mean,Mean annual transpiration (m³ per tree)
+results/fig5_stage_budgets.csv,U,Mean annual uptake (g per tree)
+results/fig5_stage_budgets.csv,U_sd,SD of annual uptake among years
+results/fig5_stage_budgets.csv,U_ET,Stage uptake to ET ratio (mg/L)
+results/fig5_stage_budgets.csv,U_ET_min,Lowest annual U/ET in the stage
+results/fig5_stage_budgets.csv,U_ET_max,Highest annual U/ET in the stage
+results/fig6_uptake_efficiency.csv,nutrient,Nutrient
+results/fig6_uptake_efficiency.csv,season,"winter Dec–Feb, spring Mar–May, summer Jun–Aug, autumn Sep–Nov"
+results/fig6_uptake_efficiency.csv,stage,"non-bearing (ages 1–3), transition (age 4), bearing (ages 5–7)"
+results/fig6_uptake_efficiency.csv,treatment,Fertigation treatment (see README); elevated-micronutrient trees pooled into N40P5K50
+results/fig6_uptake_efficiency.csv,target,Target irrigation concentration of the treatment (mg/L)
+results/fig6_uptake_efficiency.csv,eff_pct,Uptake efficiency 100 × ΣU / ΣS (%)
+results/fig6_uptake_efficiency.csv,n_trees,Number of trees
+results/fig6_uptake_efficiency.csv,tree_min,Lowest single-tree value (%)
+results/fig6_uptake_efficiency.csv,tree_max,Highest single-tree value (%)
+results/fig6_proportional_concentration.csv,nutrient,Nutrient
+results/fig6_proportional_concentration.csv,season,"winter Dec–Feb, spring Mar–May, summer Jun–Aug, autumn Sep–Nov"
+results/fig6_proportional_concentration.csv,stage,"non-bearing (ages 1–3), transition (age 4), bearing (ages 5–7)"
+results/fig6_proportional_concentration.csv,LF,Leaching fraction D/I
+results/fig6_proportional_concentration.csv,threshold_pct,100 × (1 − LF): efficiency at which drainage concentration equals irrigation concentration
+results/fig6_proportional_concentration.csv,F_simple,Supply at which U/S crosses 1 − LF (mg/L; empty = not within the tested range)
+results/fig8_forecast.csv,age,Tree age in growing years (March–February); age 1 = Mar 2019–Feb 2020
+results/fig8_forecast.csv,forecast_g,Forecast annual uptake (g per tree)
+results/fig8_forecast.csv,forecast_lo_g,Forecast with F_lo
+results/fig8_forecast.csv,forecast_hi_g,Forecast with F_hi
+results/fig8_forecast.csv,measured_U_g,Measured annual uptake (g per tree)
+results/fig8_forecast.csv,measured_sd_g,SD of measured uptake among trees
+results/fig8_forecast.csv,n_months,Months with a valid budget
+results/fig8_forecast.csv,nutrient,Nutrient

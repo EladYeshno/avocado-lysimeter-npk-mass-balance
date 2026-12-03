@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite the article and this data set."
+title: "Nutrient uptake of young 'Hass' avocado trees from planting to bearing: lysimeter N-P-K mass balance, 2019-2026"
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-03"
+license: CC-BY-4.0
+keywords: [avocado, fertigation, mass balance, lysimeter, transpiration, nitrogen, phosphorus, potassium, nutrient uptake]
+authors:
+  - family-names: Yeshno
+    given-names: Elad
+  - family-names: Or
+    given-names: Noam
+  - family-names: Kiplagat
+    given-names: Kelvin K.
+  - family-names: Fraiman
+    given-names: Yoad
+  - family-names: Hakatan
+    given-names: Yishai
+  - family-names: Gershman
+    given-names: Gilad
+  - family-names: Erel
+    given-names: Ran
